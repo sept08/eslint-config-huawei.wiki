@@ -1,0 +1,1 @@
+[ESlint](https://eslint.org/docs/rules/)-[Vue plugin](https://github.com/vuejs/eslint-plugin-vue)
