@@ -19,3 +19,17 @@ props/data/computed/methods不要同名, 易造成混淆
 ```js
 'vue/no-dupe-keys': 'error'
 ```
+* **禁止重复属性**
+
+重复属性只有最后一个是有效的
+
+规则设置：[no-duplicate-attributes](https://github.com/vuejs/eslint-plugin-vue/blob/master/docs/rules/no-duplicate-attributes.md)
+```js
+'vue/no-duplicate-attributes': 'error'
+```
+* **禁止`<template>中的语法错误`**
+
+规则设置：[no-parsing-error](https://github.com/vuejs/eslint-plugin-vue/blob/master/docs/rules/no-parsing-error.md)
+```js
+'vue/no-parsing-error': 'error'
+```
